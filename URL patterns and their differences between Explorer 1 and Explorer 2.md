@@ -1,6 +1,3 @@
-[Explorer 1](https://explorer.openphacts.org "Open PHACTS Explorer version 1") is an [ExtJS](http://www.sencha.com/products/extjs/ "ExtJS Javascript framework") based application, [Explorer 2](https://explorer2.openphacts.org "Open PHACTS Explorer version 2") is based on [Ember JS](http://emberjs.com/ "Ember JS Javascript framework"). Explorer 2 does everything that Explorer 1 does plus extra functionality like browsing all the tree hierarchies plus info for pathways and diseases and the links between them, compounds and targets.
-There are subtle differences between the URL patterns which you need to be aware of if your application currently links to Explorer 1 but you want it to now link to Explorer 2.
-
 Compound Info
 -------------
 * Exp1: http://explorer.openphacts.org/#!p=CmpdByNameForm&u=http://www.conceptwiki.org/concept/dd758846-1dac-4f0d-a329-06af9a7fa413
